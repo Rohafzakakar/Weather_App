@@ -1,0 +1,157 @@
+
+/* Reset some basic styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+/* Background Gradient */
+body {
+    background: linear-gradient(to top right, #6a11cb, #2575fc);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+    text-align: center;
+    flex-direction: column;
+    font-size: 18px;
+}
+
+.cantainer {
+    width: 90%;
+    max-width: 600px;
+    background-color: rgba(0, 0, 0, 0.7);
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 0px 4px 30px rgba(0, 0, 0, 0.3);
+}
+
+/* Search bar styles */
+.search {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 30px;
+}
+
+#search-input {
+    width: 70%;
+    padding: 10px;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    outline: none;
+    margin-right: 10px;
+}
+
+#search-button {
+    background-color: #2575fc;
+    border: none;
+    padding: 12px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+#search-button img {
+    width: 20px;
+    height: 20px;
+}
+
+#search-button:hover {
+    background-color: #6a11cb;
+}
+
+/* Error message styling */
+#error {
+    display: none;
+    background-color: #f44336;
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+
+.error p {
+    margin: 0;
+}
+
+/* Weather display section */
+.Weather {
+    margin-top: 30px;
+    color: #fff;
+}
+
+
+
+
+.celcius {
+    font-size: 48px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.city {
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+/* Weather detail styling */
+.detail {
+    display: flex;
+    justify-content: space-between;
+}
+
+.col {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+
+
+.bx {
+    font-size: 30px;
+    margin-bottom: 10px;
+    display: none;
+}
+
+.humidity, .wind {
+    font-size: 16px;
+}
+
+.humidity1p, .wind1p {
+    font-size: 18px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .cantainer {
+        padding: 20px;
+    }
+
+    #search-input {
+        width: 60%;
+    }
+}
+
+@media (max-width: 480px) {
+    .cantainer {
+        padding: 15px;
+    }
+
+    #search-input {
+        width: 55%;
+    }
+
+    .celcius {
+        font-size: 40px;
+    }
+
+    .city {
+        font-size: 20px;
+    }
+}
